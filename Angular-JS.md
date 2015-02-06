@@ -1,0 +1,102 @@
+# Angular JS
+
+* [Angular JS](http://www.angularjs.org)
+* [Angular JS Modules](https://code.angularjs.org/1.3.12/) _replace version number in URL if needed_
+* [Angular JS API Docs](https://docs.angularjs.org/api)
+
+## Tips and How-tos:
+
+### Using query strings, aka "search"
+[http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route](http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route)
+
+```
+// given url http://example.com/#/some/path?foo=bar&baz=xoxo
+var searchObject = $location.search();
+// => {foo: 'bar', baz: 'xoxo'}
+
+
+// set foo to 'yipee'
+$location.search('foo', 'yipee');
+// => $location
+```
+
+### How to use filters in a controller
+[http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362](http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362)
+
+### Use filter instead of `$sce.trustAsHtml` in controllers
+[https://gist.github.com/kmaida/10f218a0ca94edbd1d0a](https://gist.github.com/kmaida/10f218a0ca94edbd1d0a)
+
+Filter:
+```
+myApp.filter('trustAsHTML', ['$sce', function($sce){
+    return function(text) {
+        return $sce.trustAsHtml(text);
+    };
+}]);
+```
+
+HTML:
+```
+ng-bind-html="string | trustAsHTML"
+```
+
+### Whitelist subdomains in config
+```
+var urlDomain = window.location.hostname.replace('www.', '');
+
+app.config('$sceDelegateProvider', function($sceDelegateProvider) {
+    $sceDelegateProvider.resourceUrlWhitelist([
+        'self',
+        'http://*.' + urlDomain + '/**'
+    ]);
+});
+```
+
+## Debugging
+
+### Error: Unknown provider: aProvider <- a
+Something went wrong with injections being mangled during minification. Make sure code uses `[ ]` notation to prevent mangling.
+
+### Page doesn't autoscroll to top on route change
+[http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page](http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page) `ng-view autoscroll="true"`
+
+### JS doesn't know when DOM is complete
+Use a `repeat-complete` directive, ie: [http://www.nodewiz.biz/angular-js-final-callback-after-ng-repeat/](http://www.nodewiz.biz/angular-js-final-callback-after-ng-repeat/)
+
+Directive:
+```
+myApp.directive('repeatComplete', ['$timeout', function($timeout) {
+    return function(scope, element, attrs) {
+        if (scope.$last) $timeout(function(){
+            scope.$emit('onRepeatLast', element, attrs);
+        }, 1);
+    };
+}])
+```
+
+Controller:
+```
+$scope.$on('onRepeatLast', function(scope, element, attrs){
+    // do stuff when repeat is completed
+});
+```
+
+Template:
+```
+ng-repeat="record in records" repeat-complete
+```
+
+### Sorting by value
+In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
+
+```
+$scope.orderByValue = function(value) {
+    return value;
+}
+```
+
+Use that function as `orderBy`:
+
+```
+ng-repeat="item in items | orderBy:orderByValue"
+```
