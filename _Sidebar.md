@@ -1,4 +1,4 @@
-**Desktop Browsers**
+**Desktop Browser Issues**
 * [Internet Explorer](https://github.com/kmaida/debug-device-develop/wiki/Internet-Explorer)
   * [IE 8](https://github.com/kmaida/debug-device-develop/wiki/Internet-Explorer#ie8)
   * [IE 11](https://github.com/kmaida/debug-device-develop/wiki/Internet-Explorer#ie11)
@@ -6,7 +6,7 @@
 * [Firefox](https://github.com/kmaida/debug-device-develop/wiki/Firefox)
 * [Safari](https://github.com/kmaida/debug-device-develop/wiki/Safari)
 
-**Mobile Browsers**
+**Mobile Browser Issues**
 * [iOS](https://github.com/kmaida/debug-device-develop/wiki/iOS)
   * [iOS 8](https://github.com/kmaida/debug-device-develop/wiki/iOS#ios-8)
 * [Android](https://github.com/kmaida/debug-device-develop/wiki/Android)
