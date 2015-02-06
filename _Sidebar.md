@@ -19,5 +19,6 @@
   * [Debugging](https://github.com/kmaida/debug-device-develop/wiki/Angular-JS#debugging)
 
 **Plugin Issues**
+* [Modernizr](https://github.com/kmaida/debug-device-develop/wiki/Modernizr)
 
 **Go-to Plugins**
