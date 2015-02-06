@@ -1,7 +1,7 @@
 **Desktop Browser Issues**
 * [[Internet Explorer|Internet-Explorer]]
   * [[IE 8|Internet-Explorer#ie8]]
-  * [IE 11|Internet-Explorer#ie11]]
+  * [[IE 11|Internet-Explorer#ie11]]
 * [[Chrome|Chrome]]
 * [[Firefox|Firefox]]
 * [[Safari|Safari]]
