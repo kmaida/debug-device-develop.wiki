@@ -61,7 +61,7 @@ app.config('$sceDelegateProvider', function($sceDelegateProvider) {
 ```
 
 ### Sorting by value
-In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
+[https://gist.github.com/kmaida/10aeb3942221eb940a95](https://gist.github.com/kmaida/10aeb3942221eb940a95) In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
 
 ```
 $scope.orderByValue = function(value) {
