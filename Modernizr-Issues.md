@@ -1,4 +1,4 @@
-# Modernizr
+# Modernizr Issues
 
 * [Modernizr](http://www.modernizr.com)
 * [GitHub](https://github.com/Modernizr/Modernizr)
