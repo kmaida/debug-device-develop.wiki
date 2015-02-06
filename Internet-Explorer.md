@@ -44,4 +44,47 @@ if (ieVersion) {
 
 ## IE8
 
+### Does not support CORS well
+This can cause issues with things like Angular $http or standard AJAX calls to an external domain, even if the domain is setup to allow for cross-origin access.
+
+### Does not support Date.parse()
+Write a custom function to parse dates (beware of separators and formatting, modify the function appropriately for the format of dates used!)
+
+```
+function(dateStr) {
+    var dateArr = dateStr.split('/');
+    return new Date(dateArr[0], dateArr[1] - 1, dateArr[2]);
+}
+```
+
+### Does not support .filter()
+If a lot of JSON parsing is required, recommend using lodash and _.where()
+
+### Does not support .indexOf()
+[http://stackoverflow.com/questions/3629183/why-doesnt-indexof-work-on-an-array-ie8](http://stackoverflow.com/questions/3629183/why-doesnt-indexof-work-on-an-array-ie8) Add the following to add support for IE8:
+
+```
+if (!Array.prototype.indexOf) {
+    Array.prototype.indexOf = function(elt /*, from*/)
+    {
+        var len = this.length >>> 0;
+        var from = Number(arguments[1]) || 0;
+
+        from = (from < 0) ? Math.ceil(from) : Math.floor(from);
+
+        if (from < 0) { from += len; }
+
+        for (; from < len; from++) {
+            if (from in this && this[from] === elt) {
+                return from;
+            }
+        }
+        return -1;
+    };
+}
+```
+
 ## IE11
+
+### Firefox and IE11 use subpixels
+This can cause wrapping/dropping issues when dynamically-calculated box model dimensions aren't rounded up. Webkit does not have this issue.
