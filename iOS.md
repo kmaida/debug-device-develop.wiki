@@ -17,6 +17,7 @@ if (iOS) {
 ### Form fields auto-zoom when focused
 Form field text must be 16px or greater, otherwise auto-zoom will be triggered
 
+***
 ## iOS 8
 
 ### iPad - Too many CSS3 animations can overload memory
