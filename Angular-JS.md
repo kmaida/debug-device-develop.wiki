@@ -66,8 +66,24 @@ Use that function as `orderBy`:
 ```
 ng-repeat="item in items | orderBy:orderByValue"
 ```
+### Angular < 1.3 doesn't support `ng-model-options` on form elements
+Add support for this feature by implementing this: [https://github.com/fergaldoyle/modelOptions](https://github.com/fergaldoyle/modelOptions) (or upgrade to Angular 1.3 if possible).
 
 ## Debugging
+
+### ng-cloak doesn't prevent FOUC
+[http://briantree.se/quick-tip-15-fix-ng-cloak-flicker-angularjs/](http://briantree.se/quick-tip-15-fix-ng-cloak-flicker-angularjs/) The Angular JavaScript isn't loading quick enough to have the styles take effect. Add the following styles to the main stylesheet:
+
+```
+[ng\:cloak],
+[ng-cloak],
+[data-ng-cloak],
+[x-ng-cloak],
+.ng-cloak,
+.x-ng-cloak {
+    display: none !important;
+}
+```
 
 ### Error: Unknown provider: aProvider <- a
 Something went wrong with injections being mangled during minification. Make sure code uses `[ ]` notation to prevent mangling.
@@ -100,3 +116,11 @@ Template:
 ```
 ng-repeat="record in records" repeat-complete
 ```
+
+### Internet Explorer: bindings and calculations don't work in normal `style` attributes
+Use `ng-style` instead and pass an object of CSS properties. See [http://stackoverflow.com/questions/13716993/angularjs-expression-not-working-within-style-attribute-on-ie8](http://stackoverflow.com/questions/13716993/angularjs-expression-not-working-within-style-attribute-on-ie8) and [http://code.angularjs.org/1.0.6/docs/api/ng.directive:ngStyle#comment-928097983](http://code.angularjs.org/1.0.6/docs/api/ng.directive:ngStyle#comment-928097983)
+
+`ng-style="{ width: progress + '%' }"`
+
+### Cannot sort an Object in ng-repeat using orderBy
+While `ng-repeat` allows you to iterate over an Object, it just sorts alphabetically by key (unless you pass a custom sort function to orderBy). To fix, create an array of objects to use for the `ng-repeat` item.
