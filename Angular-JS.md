@@ -52,6 +52,21 @@ app.config('$sceDelegateProvider', function($sceDelegateProvider) {
 });
 ```
 
+### Sorting by value
+In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
+
+```
+$scope.orderByValue = function(value) {
+    return value;
+}
+```
+
+Use that function as `orderBy`:
+
+```
+ng-repeat="item in items | orderBy:orderByValue"
+```
+
 ## Debugging
 
 ### Error: Unknown provider: aProvider <- a
@@ -84,19 +99,4 @@ $scope.$on('onRepeatLast', function(scope, element, attrs){
 Template:
 ```
 ng-repeat="record in records" repeat-complete
-```
-
-### Sorting by value
-In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
-
-```
-$scope.orderByValue = function(value) {
-    return value;
-}
-```
-
-Use that function as `orderBy`:
-
-```
-ng-repeat="item in items | orderBy:orderByValue"
 ```
