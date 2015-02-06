@@ -6,6 +6,14 @@
 
 ## Tips and How-tos:
 
+### Animating an `ng-if`
+[https://gist.github.com/kmaida/91affeee4fabbce74ff4](https://gist.github.com/kmaida/91affeee4fabbce74ff4)
+
+### `startFrom` filter (useful with `limitTo`)
+[https://gist.github.com/kmaida/781b2b63d75a678124d2](https://gist.github.com/kmaida/781b2b63d75a678124d2)
+
+`<div ng-repeat="item in items | startFrom:1 | limitTo:items.length-2">`
+
 ### Using query strings, aka "search"
 [http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route](http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route)
 
