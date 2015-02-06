@@ -7,7 +7,7 @@
 ## Tips and How-tos:
 
 ### Animating an `ng-if`
-[https://gist.github.com/kmaida/91affeee4fabbce74ff4](https://gist.github.com/kmaida/91affeee4fabbce74ff4)
+[https://gist.github.com/kmaida/91affeee4fabbce74ff4](https://gist.github.com/kmaida/91affeee4fabbce74ff4) Use with `ngAnimate` module that relies on CSS classes to perform animations.
 
 ### `startFrom` filter (useful with `limitTo`)
 [https://gist.github.com/kmaida/781b2b63d75a678124d2](https://gist.github.com/kmaida/781b2b63d75a678124d2)
