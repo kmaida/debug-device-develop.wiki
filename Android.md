@@ -10,6 +10,7 @@ if (android) {
 ### Rounded corners not trimming children
 Add the rounded corners to all child elements.
 
+***
 ## Android 2.3 (Gingerbread)
 ```
 if (android) {
@@ -24,6 +25,7 @@ if (android) {
 ### Broken unicode characters
 Related to code linebreaks, usually between inline tags (remove linebreaks to fix this).
 
+***
 ## Android 4.1-4.3 (Jelly Bean)
 ```
 if (android) {
