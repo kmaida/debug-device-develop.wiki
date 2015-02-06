@@ -21,4 +21,4 @@
 
 **Plugins**
 * [Modernizr Issues](https://github.com/kmaida/debug-device-develop/wiki/Modernizr-Issues)
-* [JS Plugins](https://github.com/kmaida/debug-device-develop/wiki/Plugins)
+* [JS Plugins](https://github.com/kmaida/debug-device-develop/wiki/JS-Plugins)
