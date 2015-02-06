@@ -1,2 +1,2 @@
 # debug-device-develop
-## Browser and device debugging, go-to plugins, tips, tricks, and useful code snippets
+Browser and device debugging tips, go-to plugin choices, and neat tips and links to resources for front-end development.
