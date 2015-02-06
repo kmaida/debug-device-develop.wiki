@@ -4,6 +4,7 @@
 * [Angular JS Modules](https://code.angularjs.org/1.3.12/) _replace version number in URL if needed_
 * [Angular JS API Docs](https://docs.angularjs.org/api)
 
+***
 ## Tips and How-tos:
 
 ### Animating an `ng-if`
@@ -74,7 +75,7 @@ Use that function as `orderBy`:
 ```
 ng-repeat="item in items | orderBy:orderByValue"
 ```
-
+***
 ## Debugging
 
 ### ng-cloak doesn't prevent FOUC
@@ -131,6 +132,7 @@ Use `ng-style` instead and pass an object of CSS properties. See [http://stackov
 ### Cannot sort an Object in ng-repeat using orderBy
 While `ng-repeat` allows you to iterate over an Object, it just sorts alphabetically by key (unless you pass a custom sort function to orderBy). To fix, create an array of objects to use for the `ng-repeat` item.
 
+***
 ## Useful Plugins / Modules
 
 ### [Angular Chosen](https://github.com/localytics/angular-chosen)
