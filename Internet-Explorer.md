@@ -1,6 +1,8 @@
 # Internet Explorer
 ## UA Detection
 Detect user agent for all versions of IE, including those masquerading as Mozilla (IE11 and IE12).
+
+_This should be placed in the head of the document, before the stylesheets are called._
 ```
 // Detect IE
 // returns version of IE or false, if browser is not Internet Explorer
