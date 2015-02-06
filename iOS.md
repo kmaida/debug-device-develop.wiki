@@ -10,7 +10,8 @@ if (iOS) {
 ```
 
 ### Text size changes on orientation change
-[http://stackoverflow.com/questions/2710764/preserve-html-font-size-when-iphone-orientation-changes-from-portrait-to-landsca](http://stackoverflow.com/questions/2710764/preserve-html-font-size-when-iphone-orientation-changes-from-portrait-to-landsca)
+[http://stackoverflow.com/questions/2710764/preserve-html-font-size-when-iphone-orientation-changes-from-portrait-to-landsca](http://stackoverflow.com/questions/2710764/preserve-html-font-size-when-iphone-orientation-changes-from-portrait-to-landsca) Add the following to CSS:
+
 `html { -webkit-text-size-adjust: 100%; }`
 
 ### Form fields auto-zoom when focused
