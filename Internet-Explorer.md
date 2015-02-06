@@ -32,9 +32,12 @@ var detectIE = function() {
 };
 
 // if detectIE() is not false, add classes "ie" and "ie[version number]" to the HTML tag
-var ieClass = detectIE() ? ' ie ie' + detectIE();
+var ieVersion = detectIE();
 
-document.getElementsByTagName('html')[0].className += ieClass;
+if (ieVersion) {
+    var ieClass = ' ie ie' + ieVersion;
+    document.getElementsByTagName('html')[0].className += ieClass;
+}
 ```
 
 ## IE8
