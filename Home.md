@@ -2,3 +2,5 @@
 Browser and device debugging tips, go-to plugin choices, and neat tips and links to resources for front-end development.
 
 Use the sidebar to navigate the wiki.
+
+Unsorted snippets are located in [Gist](https://gist.github.com/kmaida)
