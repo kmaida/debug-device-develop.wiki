@@ -40,7 +40,7 @@ if (ieVersion) {
     document.getElementsByTagName('html')[0].className += ieClass;
 }
 ```
-
+***
 ## IE8
 
 ### Does not support CORS well
@@ -82,7 +82,7 @@ if (!Array.prototype.indexOf) {
     };
 }
 ```
-
+***
 ## IE11
 
 ### Firefox and IE11 use subpixels
