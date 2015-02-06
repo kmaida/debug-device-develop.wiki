@@ -66,8 +66,6 @@ Use that function as `orderBy`:
 ```
 ng-repeat="item in items | orderBy:orderByValue"
 ```
-### Angular < 1.3 doesn't support `ng-model-options` on form elements
-Add support for this feature by implementing this: [https://github.com/fergaldoyle/modelOptions](https://github.com/fergaldoyle/modelOptions) (or upgrade to Angular 1.3 if possible).
 
 ## Debugging
 
@@ -124,3 +122,17 @@ Use `ng-style` instead and pass an object of CSS properties. See [http://stackov
 
 ### Cannot sort an Object in ng-repeat using orderBy
 While `ng-repeat` allows you to iterate over an Object, it just sorts alphabetically by key (unless you pass a custom sort function to orderBy). To fix, create an array of objects to use for the `ng-repeat` item.
+
+## Useful Plugins / Modules
+
+### [Angular Chosen](https://github.com/localytics/angular-chosen)
+Custom `select` directive that allows [jQuery Chosen](https://harvesthq.github.io/chosen/) to be used with Angular JS. (Still need to include the Chosen jQuery plugin as well as inject the `localytics.directives` into  app.)
+
+### [ngModelOptions](https://github.com/fergaldoyle/modelOptions)
+Enables `ng-model-options` for Angular 1.2 (1.3 ships with this feature).
+
+### [ngInfiniteScroll](http://binarymuse.github.io/ngInfiniteScroll/)
+Implement infinite scroll in Angular (supports using preloaded data or AJAX calls for additional data on scroll).
+
+### [Angular mediaCheck](https://github.com/kmaida/angular-mediaCheck)
+Demo available at [http://dev.kim-maida.com/angular-mediaCheck/demo/](http://dev.kim-maida.com/angular-mediaCheck/demo/)
