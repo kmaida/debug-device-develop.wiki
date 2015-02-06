@@ -2,6 +2,7 @@
   * [IE 8](https://github.com/kmaida/debug-device-develop/wiki/Internet-Explorer#ie8)
   * [IE 11](https://github.com/kmaida/debug-device-develop/wiki/Internet-Explorer#ie11)
 * [Chrome](https://github.com/kmaida/debug-device-develop/wiki/Chrome)
+* [Safari](https://github.com/kmaida/debug-device-develop/wiki/Safari)
 * [Android](https://github.com/kmaida/debug-device-develop/wiki/Android)
   * [Android 2.3 Gingerbread](https://github.com/kmaida/debug-device-develop/wiki/Android#android-23-gingerbread)
   * [Android 4.1-4.3 Jelly Bean](https://github.com/kmaida/debug-device-develop/wiki/Android#android-41-43-gingerbread)
