@@ -14,6 +14,9 @@
   * [Android 4.1-4.3 Jelly Bean](https://github.com/kmaida/debug-device-develop/wiki/Android#android-41-43-gingerbread)
 
 **JavaScript Frameworks**
+* [Angular JS](https://github.com/kmaida/debug-device-develop/wiki/Angular-JS)
+  * [Tips and How-tos](https://github.com/kmaida/debug-device-develop/wiki/Angular-JS#tips-and-how-tos)
+  * [Debugging](https://github.com/kmaida/debug-device-develop/wiki/Angular-JS#debugging)
 
 **Plugin Issues**
 
