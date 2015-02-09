@@ -10,11 +10,6 @@
 ### Animating an `ng-if`
 [https://gist.github.com/kmaida/91affeee4fabbce74ff4](https://gist.github.com/kmaida/91affeee4fabbce74ff4) Use with `ngAnimate` module that relies on CSS classes to perform animations.
 
-### `startFrom` filter (useful with `limitTo`)
-[https://gist.github.com/kmaida/781b2b63d75a678124d2](https://gist.github.com/kmaida/781b2b63d75a678124d2)
-
-`<div ng-repeat="item in items | startFrom:1 | limitTo:items.length-2">`
-
 ### Using query strings, aka "search"
 [http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route](http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route)
 
@@ -28,12 +23,31 @@ var searchObject = $location.search();
 $location.search('foo', 'yipee');
 // => $location
 ```
+### `startFrom` filter (useful with `limitTo`)
+[https://gist.github.com/kmaida/781b2b63d75a678124d2](https://gist.github.com/kmaida/781b2b63d75a678124d2)
+
+`<div ng-repeat="item in items | startFrom:1 | limitTo:items.length-2">`
 
 ### How to use filters in a controller
 [http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362](http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362)
 
 #### Using `orderBy` in a controller
 [http://stackoverflow.com/a/18541312](http://stackoverflow.com/a/18541312) Inject `$filter` and use `$scope.array = $filter('orderBy')($scope.array, 'propertyToOrderBy');`
+
+### Sorting a single-dimensional array by value
+[https://gist.github.com/kmaida/10aeb3942221eb940a95](https://gist.github.com/kmaida/10aeb3942221eb940a95) In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
+
+```
+$scope.orderByValue = function(value) {
+    return value;
+}
+```
+
+Use that function as `orderBy`:
+
+```
+ng-repeat="item in items | orderBy:orderByValue"
+```
 
 ### Use filter instead of `$sce.trustAsHtml` in controllers
 [https://gist.github.com/kmaida/10f218a0ca94edbd1d0a](https://gist.github.com/kmaida/10f218a0ca94edbd1d0a)
@@ -64,20 +78,6 @@ app.config('$sceDelegateProvider', function($sceDelegateProvider) {
 });
 ```
 
-### Sorting by value
-[https://gist.github.com/kmaida/10aeb3942221eb940a95](https://gist.github.com/kmaida/10aeb3942221eb940a95) In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
-
-```
-$scope.orderByValue = function(value) {
-    return value;
-}
-```
-
-Use that function as `orderBy`:
-
-```
-ng-repeat="item in items | orderBy:orderByValue"
-```
 ***
 ## Debugging
 
