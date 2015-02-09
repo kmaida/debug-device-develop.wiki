@@ -32,6 +32,9 @@ $location.search('foo', 'yipee');
 ### How to use filters in a controller
 [http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362](http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362)
 
+#### Using `orderBy` in a controller
+[http://stackoverflow.com/a/18541312](http://stackoverflow.com/a/18541312) Inject `$filter` and use `$scope.array = $filter('orderBy')($scope.array, 'propertyToOrderBy');`
+
 ### Use filter instead of `$sce.trustAsHtml` in controllers
 [https://gist.github.com/kmaida/10f218a0ca94edbd1d0a](https://gist.github.com/kmaida/10f218a0ca94edbd1d0a)
 
