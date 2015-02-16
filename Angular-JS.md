@@ -149,3 +149,6 @@ Implement infinite scroll in Angular (supports using preloaded data or AJAX call
 
 ### [Angular mediaCheck](https://github.com/kmaida/angular-mediaCheck)
 Demo available at [http://dev.kim-maida.com/angular-mediaCheck/demo/](http://dev.kim-maida.com/angular-mediaCheck/demo/)
+
+### [angular-custom-inputs](https://github.com/kmaida/angular-custom-inputs)
+Directives for custom checkbox and radio inputs.
