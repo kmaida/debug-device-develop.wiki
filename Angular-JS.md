@@ -18,7 +18,6 @@
 var searchObject = $location.search();
 // => {foo: 'bar', baz: 'xoxo'}
 
-
 // set foo to 'yipee'
 $location.search('foo', 'yipee');
 // => $location
@@ -65,6 +64,30 @@ HTML:
 ```
 ng-bind-html="string | trustAsHTML"
 ```
+
+### `noWidows` filter
+[https://gist.github.com/kmaida/278ed44956df572837c8](https://gist.github.com/kmaida/278ed44956df572837c8) Puts a non-breaking space between words ensuring that at least two of the last words are together on a line. This relies on inserting `&nbsp;`, so it requires the use of `ng-bind-html` and `trustAsHTML`. 
+
+Filter:
+```
+myApp.filter('noWidows',function(){
+	return function(input){
+		var wordArray = input.split(' ');
+
+		if (wordArray.length > 1) {
+			wordArray[wordArray.length - 2] += '&nbsp;' + wordArray[wordArray.length - 1];
+			wordArray.pop();
+
+			return wordArray.join(' ');
+		} else {
+			return input;
+		}
+	};
+});
+```
+
+HTML: 
+```<p ng-bind-html="content | noWidows | trustAsHTML"></p>```
 
 ### Whitelist subdomains in config
 ```
