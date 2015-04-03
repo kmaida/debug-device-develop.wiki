@@ -25,18 +25,21 @@ var searchObject = $location.search();
 $location.search('foo', 'yipee');
 // => $location
 ```
-### `startFrom` filter (useful with `limitTo`)
+
+### Filters / Sorting
+
+#### `startFrom` filter (useful with `limitTo`)
 [https://gist.github.com/kmaida/781b2b63d75a678124d2](https://gist.github.com/kmaida/781b2b63d75a678124d2)
 
 `<div ng-repeat="item in items | startFrom:1 | limitTo:items.length-2">`
 
-### How to use filters in a controller
+#### How to use filters in a controller
 [http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362](http://stackoverflow.com/questions/14302267/how-to-use-a-filter-in-a-controller/14303362#14303362)
 
-#### Using `orderBy` in a controller
+##### Using `orderBy` in a controller
 [http://stackoverflow.com/a/18541312](http://stackoverflow.com/a/18541312) Inject `$filter` and use `$scope.array = $filter('orderBy')($scope.array, 'propertyToOrderBy');`
 
-### Sorting a single-dimensional array by value
+#### Sorting a single-dimensional array by value
 [https://gist.github.com/kmaida/10aeb3942221eb940a95](https://gist.github.com/kmaida/10aeb3942221eb940a95) In order to sort an array `["item", "item2", etc]` by value (string or primitive), create an orderBy function that simply returns the value:
 
 ```
@@ -51,7 +54,7 @@ Use that function as `orderBy`:
 ng-repeat="item in items | orderBy:orderByValue"
 ```
 
-### Use filter instead of `$sce.trustAsHtml` in controllers
+#### Use filter instead of `$sce.trustAsHtml` in controllers
 [https://gist.github.com/kmaida/10f218a0ca94edbd1d0a](https://gist.github.com/kmaida/10f218a0ca94edbd1d0a)
 
 Filter:
@@ -68,7 +71,7 @@ HTML:
 ng-bind-html="string | trustAsHTML"
 ```
 
-### `noWidows` filter
+#### `noWidows` filter
 [https://gist.github.com/kmaida/278ed44956df572837c8](https://gist.github.com/kmaida/278ed44956df572837c8) Puts a non-breaking space between words ensuring that at least two of the last words are together on a line. This relies on inserting `&nbsp;`, so it requires the use of `ng-bind-html` and `trustAsHTML`. 
 
 Filter:
@@ -122,7 +125,7 @@ app.config('$sceDelegateProvider', function($sceDelegateProvider) {
 ```
 
 ### Error: Unknown provider: aProvider <- a
-Something went wrong with injections being mangled during minification. Make sure code uses `[ ]` notation to prevent mangling.
+Something went wrong with injections being mangled during minification. Make sure code uses `$inject.function = [ ];` notation to prevent mangling.
 
 ### Page doesn't autoscroll to top on route change
 [http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page](http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page) `ng-view autoscroll="true"`
