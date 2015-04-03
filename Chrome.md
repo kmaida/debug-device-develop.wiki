@@ -1,9 +1,11 @@
 # Chrome (Webkit)
 
 ### JS window width calculations don't match media queries
-There is about a 25px-ish discrepancy between media queries and JS-calculated widths due to the scrollbar in Chrome and other webkit browsers. This can be fixed by using matchMedia with fallbacks for other browsers (that do not support matchMedia but also do not have this problem).
+There is about a 25px-ish discrepancy between media queries and JS-calculated widths due to the scrollbar in Chrome and other webkit browsers. 
 
-matchMedia polyfill: [matchMedia](https://github.com/paulirish/matchMedia.js/blob/master/matchMedia.js)
+This can be fixed by using matchMedia with fallbacks for other browsers (that do not support matchMedia but also do not have this problem).
+
+matchMedia polyfill for other browsers: [matchMedia](https://github.com/paulirish/matchMedia.js/blob/master/matchMedia.js)
 
 ```
 function getViewFormat() {
