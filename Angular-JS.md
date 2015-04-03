@@ -7,10 +7,9 @@
 ***
 ## Tips and How-tos:
 
-### Angular Styleguide
-[https://github.com/johnpapa/angular-styleguide](Angular Styleguide) by John Papa.
+For general formatting, please refer to the [Angular Styleguide](https://github.com/johnpapa/angular-styleguide) by John Papa.
 
-### Animating an `ng-if`
+### Animating `ng-if`
 [https://gist.github.com/kmaida/91affeee4fabbce74ff4](https://gist.github.com/kmaida/91affeee4fabbce74ff4) Use with `ngAnimate` module that relies on CSS classes to perform animations.
 
 ### Using query strings, aka "search"
