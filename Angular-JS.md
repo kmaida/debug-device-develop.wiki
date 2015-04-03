@@ -71,7 +71,7 @@ ng-bind-html="string | trustAsHTML"
 ```
 
 #### `noWidows` filter
-[https://gist.github.com/kmaida/278ed44956df572837c8](https://gist.github.com/kmaida/278ed44956df572837c8) Puts a non-breaking space between words ensuring that at least two of the last words are together on a line. This relies on inserting `&nbsp;`, so it requires the use of `ng-bind-html` and `trustAsHTML`. 
+[https://gist.github.com/kmaida/278ed44956df572837c8](https://gist.github.com/kmaida/278ed44956df572837c8) Puts a non-breaking space between the last two words ensuring that at least two words are together on the last line. This relies on inserting `&nbsp;`, so it requires the use of `ng-bind-html` and `trustAsHTML` and will not work on standard interpolated text.
 
 Filter:
 ```
