@@ -23,3 +23,6 @@ Scroll smoothly to a point on a site.
 
 ### [Kalypto](https://github.com/localpcguy/Kalypto)
 Replaces radio buttons and checkboxes with `a` tags for custom styling.
+
+### [Slick](http://kenwheeler.github.io/slick/)
+Responsive carousel that addresses issues with both Swiper and Owl Carousel.
