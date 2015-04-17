@@ -110,6 +110,8 @@ app.config('$sceDelegateProvider', function($sceDelegateProvider) {
 
 Some general information about error handling in promises is available here: [Promises and Error Handling](http://making.change.org/post/69613524472/promises-and-error-handling)
 
+Angular-specific information is here: [http://stackoverflow.com/questions/12505760/processing-http-response-in-service](http://stackoverflow.com/questions/12505760/processing-http-response-in-service)
+
 **Service:**
 
 The following code specifically manages failed `$http` `GET` calls returning `string` as response data instead of throwing a 404.
