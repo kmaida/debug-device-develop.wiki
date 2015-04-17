@@ -106,6 +106,32 @@ app.config('$sceDelegateProvider', function($sceDelegateProvider) {
 });
 ```
 
+### Working with promises in `$http`
+
+Some general information about error handling in promises is available here: [Promises and Error Handling](http://making.change.org/post/69613524472/promises-and-error-handling)
+
+**Service:**
+
+The following code specifically manages failed `$http` `GET` calls returning `string` as response data instead of throwing a 404.
+```
+this.getUser = function() {
+    return $http
+        .get('/api/me')
+	.then(function(response) {
+	    if (typeof response.data === 'object') {
+	    	return response.data;
+	    } else {
+	        throw new Error('retrieved data is not typeof object.');
+	    }	
+	);
+};
+````
+
+**Calling the service:**
+```
+userData.getUser().then(_getUserSuccess, _getUserError);
+```
+
 ***
 ## Debugging
 
