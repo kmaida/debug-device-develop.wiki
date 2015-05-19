@@ -194,6 +194,9 @@ While `ng-repeat` allows you to iterate over an Object, it just sorts alphabetic
 ***
 ## Useful Plugins / Modules
 
+### [Awesome Angular List](https://github.com/gianarb/awesome-angularjs)
+Aggregated AngularJS resources from around GitHub.
+
 ### [Angular Chosen](https://github.com/localytics/angular-chosen)
 Custom `select` directive that allows [jQuery Chosen](https://harvesthq.github.io/chosen/) to be used with Angular JS. (Still need to include the Chosen jQuery plugin as well as inject the `localytics.directives` into  app.)
 
