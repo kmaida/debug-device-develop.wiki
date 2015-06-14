@@ -12,6 +12,17 @@ For general formatting, please refer to the [Angular Styleguide](https://github.
 ### Animating `ng-if`
 [https://gist.github.com/kmaida/91affeee4fabbce74ff4](https://gist.github.com/kmaida/91affeee4fabbce74ff4) Use with `ngAnimate` module that relies on CSS classes to perform animations.
 
+### Adding an empty selection to `select` elements
+
+```
+<select id="someId"
+	name="someName"
+	ng-options="item as item for item in someItems"
+	ng-model="someItemModel">
+	<option value="">None</option>
+</select>
+```
+
 ### Using query strings, aka "search"
 [http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route](http://stackoverflow.com/questions/17513093/how-can-i-set-a-query-parameter-in-angularjs-without-doing-a-route)
 
