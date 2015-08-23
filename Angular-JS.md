@@ -1,7 +1,7 @@
 # Angular JS
 
 * [Angular JS](http://www.angularjs.org)
-* [Angular JS Modules](https://code.angularjs.org/1.4.0/) _replace version number in URL if needed_
+* [Angular JS Modules](https://code.angularjs.org/1.4.4/) _replace version number in URL if needed_
 * [Angular JS API Docs](https://docs.angularjs.org/api)
 
 ***
