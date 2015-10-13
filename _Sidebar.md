@@ -17,7 +17,7 @@
 * [[CSS/Sass|css---sass]]
 
 **JavaScript / JavaScript Frameworks**
-*[[AJAX/XHR Requests|AJAX-XHR]]
+* [[AJAX/XHR Requests|AJAX-XHR]]
 * [[Angular JS|Angular-JS]]
   * [[Tips and How-tos|Angular-JS#tips-and-how-tos]]
   * [[Debugging|Angular-JS#debugging]]
