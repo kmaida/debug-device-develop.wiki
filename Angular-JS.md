@@ -168,6 +168,9 @@ Something went wrong with injections being mangled during minification. Make sur
 ### Page doesn't autoscroll to top on route change
 [http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page](http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page) `ng-view autoscroll="true"`
 
+### Inputs have `ng-trim` turned on by default
+Add `ng-trim="false"` attribute to inputs if want whitespace characters to trigger `$watch`.
+
 ### JS doesn't know when DOM is complete
 Use a `repeat-complete` directive, ie: [http://www.nodewiz.biz/angular-js-final-callback-after-ng-repeat/](http://www.nodewiz.biz/angular-js-final-callback-after-ng-repeat/)
 
