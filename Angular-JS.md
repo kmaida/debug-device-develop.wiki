@@ -138,11 +138,75 @@ this.getUser = function() {
 	    }	
 	);
 };
-````
+```
 
 **Calling the service:**
 ```
 userData.getUser().then(_getUserSuccess, _getUserError);
+```
+
+### Custom form validation directives
+
+HTML:
+```
+<textarea ng-model="emailInfo.commentOrQuestion" max-char-count="255" name="question" ng-trim="false" required></textarea>
+```
+
+JS (simplified example, not Styleguide-safe):
+```
+angular.module('myApp').directive('maxCharCount', function($compile){
+	return {
+		restrict: 'A',
+		require: 'ngModel',
+		scope: {
+			maxCharCount: '=',
+			ngModel: '='
+		},
+		link: function($scope, $element, $attrs, ngModel){
+			// add character counter to DOM
+			var $p = angular.element('<p class="remainingCharCount" ng-bind="maxCharCount - valLen" ng-class="{invalid: valLen > maxCharCount}" />');
+			$p.insertAfter($element);
+			$compile($p)($scope);
+
+			/**
+			 * $watch ngModel for changes to update remaining character count
+			 */
+			$scope.$watch('ngModel', function(newVal, oldVal) {
+				if (newVal && ngModel.$modelValue) {
+					$scope.valLen = ngModel.$modelValue.length;
+				} else {
+					$scope.valLen = 0;
+				}
+			});
+
+			/**
+			 * Is the value valid for 'manualMax'?
+			 *
+			 * @param value {string}
+			 * @returns {string} value
+			 * @private
+			 */
+			function _valueValid(value) {
+				var _isValid;
+
+				if (value !== undefined && value !== null) {
+					_isValid = value.length <= $scope.maxCharCount;
+				} else {
+					_isValid = true;
+				}
+
+				ngModel.$setValidity('manualMax', _isValid);
+				return value;
+			}
+
+			// validation: DOM -> model
+			ngModel.$parsers.unshift(_valueValid);
+
+			// validation: model -> DOM
+			ngModel.$formatters.unshift(_valueValid);
+		}
+	}
+});
 ```
 
 ***
