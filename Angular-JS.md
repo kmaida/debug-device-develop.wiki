@@ -227,7 +227,7 @@ angular.module('myApp').directive('maxCharCount', function($compile){
 ```
 
 ### Error: Unknown provider: aProvider <- a
-Something went wrong with injections being mangled during minification. Make sure code uses `$inject.function = [ ];` notation to prevent mangling.
+Something went wrong with injections being mangled during minification. Make sure code uses `function.$inject = [ ];` notation to prevent mangling.
 
 ### Page doesn't autoscroll to top on route change
 [http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page](http://stackoverflow.com/questions/21055952/changing-route-doesnt-scroll-to-top-in-the-new-page) `ng-view autoscroll="true"`
