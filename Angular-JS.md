@@ -145,6 +145,28 @@ this.getUser = function() {
 userData.getUser().then(_getUserSuccess, _getUserError);
 ```
 
+### Using route parameters with `routeResolve`
+
+Route:
+```
+.when('/work/:slug', {
+	templateUrl: 'ng-app/pages/work-detail/WorkDetail.view.html',
+	controller: 'WorkDetailCtrl',
+	controllerAs: 'wd',
+	resolve: {
+		resolveWorkDetail: resolveWorkDetail
+	}
+})
+```
+
+Resolve function:
+```
+resolveWorkDetail.$inject = ['JSONData', '$route'];
+function resolveWorkDetail(JSONData, $route) {
+	return JSONData.getWebWorkDetail($route.current.params.slug);
+}
+```
+
 ### Custom form validation directives
 
 HTML:
